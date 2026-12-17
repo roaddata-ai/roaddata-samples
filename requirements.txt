@@ -1,0 +1,13 @@
+# Data download
+huggingface_hub>=0.34
+# Notebooks
+numpy
+pandas
+pyarrow
+matplotlib
+opencv-python-headless
+pillow
+jupyter
+# Isaac Lab task notebook only (CPU is enough)
+torch
+usd-core

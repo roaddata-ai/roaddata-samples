@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these samples or this code, please cite it as below."
+title: "RoadData.AI samples: notebooks for real-world street data"
+type: software
+authors:
+  - name: "RoadData.AI"
+    website: "https://catalog.roaddata.ai/"
+repository-code: "https://github.com/roaddata-ai/roaddata-samples"
+url: "https://catalog.roaddata.ai/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - autonomous driving
+  - physical AI
+  - robotics
+  - world models
+  - computer vision
+  - dataset
