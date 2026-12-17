@@ -1,5 +1,7 @@
 # RoadData.AI samples
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25334369.svg)](https://doi.org/10.5281/zenodo.25334369)
+
 Notebooks that download free samples of [RoadData.AI](https://catalog.roaddata.ai/?utm_source=github&utm_medium=repo&utm_campaign=roaddata-samples) real-world street data and read them with plain Python: dashcam video from vehicles driving US streets, with the vehicle's satellite position (GPS, Global Positioning System) and inertial motion (IMU, inertial measurement unit) on the video's clock, and what we build from it for autonomous vehicles, robots and world models. Faces and license plates are blurred.
 
 ## Quickstart (no sign-in)
@@ -38,6 +40,10 @@ The notebooks need only NumPy, pandas, Matplotlib, OpenCV and pyarrow; the Isaac
 
 - Packages for CARLA, NVIDIA Isaac Sim, Isaac Lab, GR00T, Cosmos-Reason and ROS 2: [roaddata-integrations](https://github.com/roaddata-ai/roaddata-integrations)
 - Full collections, other cities and commercial licenses: [catalog.roaddata.ai](https://catalog.roaddata.ai/?utm_source=github&utm_medium=repo&utm_campaign=roaddata-samples) · [contact us](https://roaddata.ai/contact/?topic=github)
+
+## Cite
+
+Archived on Zenodo: [doi.org/10.5281/zenodo.25334369](https://doi.org/10.5281/zenodo.25334369) (all versions). GitHub's "Cite this repository" button gives the citation from [CITATION.cff](CITATION.cff).
 
 ## License
 
